@@ -1,0 +1,25 @@
+   body{
+     background-color: black;
+     color: white;
+        }
+
+        #li{
+            font-size : 18px;
+            color : blue;
+        }
+
+        #html{
+            color: rgb(255, 145, 0);
+        }
+
+        #css{
+            color: rgb(3, 179, 255);
+        }
+ 
+        #javascript{
+            color: rgb(253, 253, 0);
+        }
+        /* 2º li como azul
+           3º li como amarelo
+        
+        */
