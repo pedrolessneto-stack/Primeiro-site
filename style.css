@@ -19,7 +19,22 @@
         #javascript{
             color: rgb(253, 253, 0);
         }
-        /* 2º li como azul
-           3º li como amarelo
-        
-        */
+
+        button{
+            background-color: black;
+            color: aliceblue;
+            padding: 20px 30px;
+            /* ESPAÇO EXTERNO */
+            border-radius: 10px; /*BORDA*/
+            max-width: 100px;
+        }
+        span{
+            font-size:20px;
+            color: rgb(255, 255, 255);
+
+        }
+
+        div{
+            display: flex;
+            flex-direction: column;
+        }
