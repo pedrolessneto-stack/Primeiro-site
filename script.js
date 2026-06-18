@@ -14,5 +14,15 @@
 
     //função
     function aumentarFonte(){
-      document.body.style.fontSize =
+      document.body.style.fontSize = fonte + "px"
+   
     }
+
+    //BOTAO DO CONTRASTE
+const contraste = document.getElementById("contraste")
+contraste.addEventListener("click", mudarContraste)
+
+    //FUNCAO DO CONTRASTE
+function mudarContraste(){
+  document.body.style.color = "yellow"
+}
