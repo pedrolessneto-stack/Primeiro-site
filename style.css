@@ -1,6 +1,10 @@
-   body{
+body{
      background-color: black;
      color: white;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
         }
 
         #li{
@@ -37,9 +41,15 @@
         div{
             display: flex;
             flex-direction: column;
+             align-items: center;
+             justify-content: center;
         }
         #acessivel{
-            displey: fixed;
-            left: 20px;
+            position: fixed;
+            right: 20px;
             bottom: 20px;
-            
+        }
+
+        hr{
+            width: 50%;
+        }
